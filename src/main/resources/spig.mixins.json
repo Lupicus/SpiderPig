@@ -1,0 +1,10 @@
+{
+  "required": true,
+  "package": "com.lupicus.spig.mixin",
+  "client": [
+    "EntityRenderersMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
